@@ -1,12 +1,14 @@
 # Omarchy 简体中文界面
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 **简体中文** | [English](README.en.md)
 
 面向 Omarchy 4 的非官方简体中文本地化项目。它从本机当前安装的 Omarchy 源文件生成用户级插件克隆，不修改 `/usr/share/omarchy`，也不在仓库中重新分发 Omarchy 的插件源码。
 
 ## 版本与兼容性
 
-当前项目版本：**0.2.0**。项目版本独立于 Omarchy 的系统版本。
+当前项目版本：**0.2.1**。项目版本独立于 Omarchy 的系统版本。
 
 - [正式版本与源码下载](https://github.com/QueedWen/omarchy-zh-cn/releases)
 - [更新记录](CHANGELOG.md) · [版本发布与备份说明](docs/releases.md)
@@ -198,4 +200,4 @@ omarchy-zh-sync
 
 ## 声明
 
-这是社区项目，与 Omarchy 官方无隶属关系。Omarchy 及其源码遵循其上游许可证；本仓库只包含本项目编写的安装逻辑、同步逻辑和中文翻译，采用 MIT 许可证。
+这是社区项目，与 Omarchy 官方无隶属关系。Omarchy 及其源码遵循其上游许可证，第三方图标资源的来源与许可见 [agents-overlay/assets/NOTICE.md](agents-overlay/assets/NOTICE.md)；本仓库只包含本项目编写的安装逻辑、同步逻辑、文档和中文翻译，自 0.2.1 起采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`）。

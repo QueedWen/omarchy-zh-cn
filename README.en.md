@@ -1,12 +1,14 @@
 # Omarchy Simplified Chinese Localization
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 [简体中文](README.md) | **English**
 
 An unofficial Simplified Chinese localization project for Omarchy 4. It generates user-scoped plugin clones from the Omarchy sources currently installed on the machine. It never modifies `/usr/share/omarchy` and does not redistribute Omarchy plugin source code in this repository.
 
 ## Version and Compatibility
 
-Current project version: **0.2.0**. Project versions are independent of Omarchy system versions.
+Current project version: **0.2.1**. Project versions are independent of Omarchy system versions.
 
 - [Releases and source downloads](https://github.com/QueedWen/omarchy-zh-cn/releases)
 - [Changelog](CHANGELOG.md) · [Release and backup guide (Chinese)](docs/releases.md)
@@ -196,4 +198,4 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before contributing translations.
 
 ## Disclaimer
 
-This is a community project and is not affiliated with the official Omarchy project. Omarchy and its source code are governed by their upstream licenses. This repository contains only the installation logic, synchronization logic, and Chinese translations written for this project, and is licensed under the MIT License.
+This is a community project and is not affiliated with the official Omarchy project. Omarchy and its source code are governed by their upstream licenses, and third-party mark attributions remain under their original licenses (see [agents-overlay/assets/NOTICE.md](agents-overlay/assets/NOTICE.md)). This repository contains only the installation logic, synchronization logic, documentation, and Chinese translations written for this project, and starting with 0.2.1 is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`).
